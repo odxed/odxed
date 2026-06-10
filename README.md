@@ -93,15 +93,15 @@ quote      : "In the world of code, the only limit is imagination."
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=lun2a5&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d0d1a&title_color=9B59F7&icon_color=5B8AF7&text_color=c9d1d9"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=odxed&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d0d1a&title_color=9B59F7&icon_color=5B8AF7&text_color=c9d1d9"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lun2a5&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d0d1a&title_color=9B59F7&text_color=c9d1d9"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=odxed&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d0d1a&title_color=9B59F7&text_color=c9d1d9"/>
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=lun2a5&theme=tokyonight&hide_border=true&background=0d0d1a&stroke=9B59F7&ring=5B8AF7&fire=9B59F7&currStreakLabel=5B8AF7&sideLabels=9B59F7&dates=c9d1d9" alt="GitHub Streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=odxed&theme=tokyonight&hide_border=true&background=0d0d1a&stroke=9B59F7&ring=5B8AF7&fire=9B59F7&currStreakLabel=5B8AF7&sideLabels=9B59F7&dates=c9d1d9" alt="GitHub Streak"/>
 
 </div>
 
