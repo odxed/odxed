@@ -111,7 +111,7 @@ quote      : "In the world of code, the only limit is imagination."
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lun2a5&bg_color=0d0d1a&color=9B59F7&line=5B8AF7&point=ffffff&area=true&hide_border=true&area_color=1a0a2e" alt="Contribution Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=odxed&bg_color=0d0d1a&color=9B59F7&line=5B8AF7&point=ffffff&area=true&hide_border=true&area_color=1a0a2e" alt="Contribution Graph"/>
 
 </div>
 
